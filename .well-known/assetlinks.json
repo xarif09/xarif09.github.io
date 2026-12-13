@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.xarif09.droidweb.helper",
+    "sha256_cert_fingerprints": ["7A:34:1D:35:B7:E8:77:01:97:A6:CA:7B:66:E5:5D:28:CB:96:80:EF:67:E2:3B:F1:B8:38:21:63:EB:F3:D8:11"]
+  }
+}]
