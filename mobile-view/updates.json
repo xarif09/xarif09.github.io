@@ -3,7 +3,8 @@
     "mobile-view@shareef.local": {
       "updates": [
         { "version": "1.0.15", "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.15.xpi", "update_hash": "sha256:1d740141594ff2e0f6d18096e1919736ea05750e42f9da9a36b70f0a6c69cced" },
-        { "version": "1.0.16", "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.16.xpi", "update_hash": "sha256:d87c2bc49214312cb7076ba34e8656d479ca15286e3a15d6e90c1c197e0b6ae8" }
+        { "version": "1.0.16", "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.16.xpi", "update_hash": "sha256:d87c2bc49214312cb7076ba34e8656d479ca15286e3a15d6e90c1c197e0b6ae8" },
+        { "version": "1.0.17", "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.17.xpi", "update_hash": "sha256:b6215167c5b7c7ba2802a7428041d0f9b469723c47f445ac3b161ea0a6dced04" }
       ]
     }
   }
