@@ -1,0 +1,9 @@
+{
+  "addons": {
+    "mobile-view@shareef.local": {
+      "updates": [
+        { "version": "1.0.15", "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.15.xpi", "update_hash": "sha256:1d740141594ff2e0f6d18096e1919736ea05750e42f9da9a36b70f0a6c69cced" }
+      ]
+    }
+  }
+}
