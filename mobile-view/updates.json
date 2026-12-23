@@ -21,6 +21,11 @@
           "version": "1.0.18",
           "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.18.xpi",
           "update_hash": "sha256:a71c59c1bb887bc824f790fe40129e41021b8ac54e64eb810f04b31e3562bb4b"
+        },
+        {
+          "version": "1.0.19",
+          "update_link": "https://xarif09.github.io/mobile-view/MobileView-1.0.19.xpi",
+          "update_hash": "sha256:043f5de295090bd1e8a558adfaef1f8439c4fc8f9c967f339b6e42e9a68fce90"
         }
       ]
     }
